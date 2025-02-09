@@ -13,12 +13,8 @@ Sandförder Straße 20
 ## 3. Collected Data
 This app does not store or process any personal data outside of your device.
 
-## 4. Advertising via Google AdMob
-This app uses Google AdMob to display advertisements. AdMob may collect data such as your advertising ID or device-related information. For more details, refer to Google's Privacy Policy:  
-[Google Privacy Policy](https://policies.google.com/privacy)
-
-## 5. User Rights
+## 4. User Rights
 You have the right to access, correct, delete, and restrict the processing of your personal data, to the extent that it is processed.
 
-## 6. Changes to this Privacy Policy
+## 5. Changes to this Privacy Policy
 This privacy policy may be updated from time to time. Changes will be communicated within the app.
