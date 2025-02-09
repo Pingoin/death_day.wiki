@@ -5,8 +5,8 @@ Diese App legt großen Wert auf den Schutz deiner persönlichen Daten. Alle Date
 
 ## 2. Verantwortlicher
 **Verantwortlich für die Datenverarbeitung in dieser App ist:**  
-Patrick Drente 
-Sandförder Straße 20
+Patrick Drente  
+Sandförder Straße 20  
 17358 Hammer an der Uecker  
 pingoin@pingoin.eu 
 
